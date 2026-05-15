@@ -306,7 +306,7 @@ const CostCalculationSection = () => {
                   >
                     terms & conditions
                   </span>{" "}
-                  of Warespire Innovations
+                  of TechSphere Systems Limited
                 </span>
               </label>
             </div>

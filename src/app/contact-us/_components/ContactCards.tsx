@@ -150,7 +150,7 @@ const ContactCards = () => {
               Send a Message
             </p>
             <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-gray-900">
-              Send an email to support@techspheresystems.com. We'll get back to you
+              Send an email to contact@techsphere.com. We'll get back to you
               shortly
             </h2>
           </div>
